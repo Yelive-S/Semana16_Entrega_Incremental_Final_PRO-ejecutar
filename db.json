@@ -1,0 +1,164 @@
+{
+  "visitantes": [
+    {
+      "id": "v001",
+      "nombre": "Ana Martinez",
+      "correo": "ana@example.com",
+      "telefono": "3001234567",
+      "interes": "Productos agricolas",
+      "comentario": "Desea conocer el catalogo de la feria.",
+      "creadoEn": "2026-06-01T09:00:00.000Z"
+    },
+    {
+      "id": "v002",
+      "nombre": "Luis Gomez",
+      "correo": "luis@example.com",
+      "telefono": "3119876543",
+      "interes": "Talleres comunitarios",
+      "comentario": "Pregunta por horarios de capacitacion.",
+      "creadoEn": "2026-06-01T10:00:00.000Z"
+    },
+    {
+      "id": "fjnC_MmNv5I",
+      "nombre": "leo ciro",
+      "correo": "leociro@gmail.com",
+      "telefono": "3002432788",
+      "interes": "Productos agricolas",
+      "comentario": "quiero me enseñen todo lo que puedan sobre la feria digital",
+      "creadoEn": "2026-06-18T16:53:20.516Z"
+    },
+    {
+      "id": "xyCp_JB7t6U",
+      "nombre": "yesica  velez",
+      "correo": "yesica@gamil.com",
+      "telefono": "3002432788",
+      "interes": "Emprendimientos rurales",
+      "comentario": "que me muestren que es lo que ay",
+      "creadoEn": "2026-06-18T16:55:06.774Z"
+    }
+  ],
+  "mejoras": [
+    {
+      "id": "m001",
+      "titulo": "Mejorar accesibilidad de formularios",
+      "problema": "Algunos campos necesitan ayudas mas claras para el usuario.",
+      "prioridad": "Alta",
+      "implementacion": "Agregar textos de ayuda, labels y mensajes de error especificos.",
+      "estado": "Pendiente",
+      "creadoEn": "2026-06-01T11:00:00.000Z"
+    },
+    {
+      "id": "m002",
+      "titulo": "Exportar registros",
+      "problema": "La comunidad podria necesitar descargar los registros en un archivo.",
+      "prioridad": "Media",
+      "implementacion": "Crear un boton para descargar CSV o PDF.",
+      "estado": "En analisis",
+      "creadoEn": "2026-06-01T11:10:00.000Z"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "c001",
+      "requisito": "El proyecto ejecuta con npm run start",
+      "cumple": true,
+      "evidencia": "evidencias/proyecto-funcionando/image.png"
+    },
+    {
+      "id": "c002",
+      "requisito": "JSON Server funciona en http://localhost:3001",
+      "cumple": true,
+      "evidencia": "evidencias/json-server/image.png"
+    },
+    {
+      "id": "c003",
+      "requisito": "El formulario valida datos antes de guardar",
+      "cumple": true,
+      "evidencia": "evidencias/pruebas/image.png"
+    },
+    {
+      "id": "c004",
+      "requisito": "Los registros se guardan en db.json",
+      "cumple": true,
+      "evidencia": "evidencias/json-server/image-1.png"
+    },
+    {
+      "id": "c005",
+      "requisito": "La consola no muestra errores criticos",
+      "cumple": true,
+      "evidencia": "evidencias/consola/image.png"
+    },
+    {
+      "id": "c006",
+      "requisito": "El sitio se adapta a vista movil",
+      "cumple": true,
+      "evidencia": "evidencias/responsive/image.png"
+    },
+    {
+      "id": "c007",
+      "requisito": "La exposicion tiene guion y decisiones tecnicas",
+      "cumple": true,
+      "evidencia": "evidencias/exposicion/guion-exposicion.png"
+    },
+    {
+      "id": "c008",
+      "requisito": "El plan de mejora continua esta diligenciado",
+      "cumple": true,
+      "evidencia": "evidencias/pruebas/image-2.png"
+    }
+  ],
+  "decisiones": [
+    {
+      "id": "d001",
+      "decision": "Usar JSON Server",
+      "justificacion": "Permite simular una base de datos local sin construir un backend completo.",
+      "beneficio": "Facilita practicar operaciones de registro, consulta y eliminacion de datos.",
+      "creadoEn": "2026-06-01T12:00:00.000Z"
+    }
+  ],
+  "entregaFinal": [
+    {
+      "id": "e001",
+      "version": "1.0 final",
+      "estado": "En revision",
+      "responsable": "Nombre del estudiante o equipo",
+      "observaciones": "Completar checklist, evidencias y guion antes de entregar.",
+      "actualizadoEn": "2026-06-01T12:30:00.000Z"
+    }
+  ],
+  "bugs": [
+    {
+      "id": "b001",
+      "titulo": "Validacion de telefono incompleta",
+      "prioridad": "Media",
+      "estado": "Corregido",
+      "archivo": "src/js/validaciones.js",
+      "correccion": "Se cambio la regla de validacion de length < 7 a length !== 10 para exigir exactamente 10 digitos en contexto colombiano.",
+      "evidencia": "evidencias/incremento/validacion-telefono-10-digitos.png",
+      "creadoEn": "2026-06-01T13:00:00.000Z"
+    }
+  ],
+  "preguntasDefensa": [
+    {
+      "id": "p001",
+      "pregunta": "Que problema resuelve tu proyecto web?"
+    },
+    {
+      "id": "p002",
+      "pregunta": "Por que usaste JSON Server en lugar de una base real?"
+    },
+    {
+      "id": "p003",
+      "pregunta": "Que evidencia demuestra que el proyecto funciona?"
+    },
+    {
+      "id": "p004",
+      "pregunta": "Que mejora implementarias en una siguiente version?"
+    },
+    {
+      "id": "p005",
+      "pregunta": "Que decision tecnica fue la mas importante y por que?"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
